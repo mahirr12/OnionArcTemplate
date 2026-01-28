@@ -1,0 +1,26 @@
+{
+    "$schema": "http://json.schemastore.org/template",
+    "author": "Huseyn Hasanli",
+    "classifications": [
+        "Web",
+        "API",
+        "ASP.NET Core",
+        "Onion Architecture",
+        "Clean Architecture"
+    ],
+    "identity": "MHS.OnionArchitecture.Template",
+    "name": "MHS Onion Architecture Application Template",
+    "shortName": "mhs-onion-app",
+    "tags": {
+        "language": "C#",
+        "type": "solution",
+        "architecture": "onion",
+        "framework": "aspnetcore",
+        "category": "webapi"
+    },
+    "sourceName": "MHS.OnionArcTemplate",
+    "description": "A template for creating applications using the Onion architecture pattern in ASP.NET Core.",
+    "preferNameDirectory": true,
+    "defaultName": "MhsOnionApp",
+    "icon": "mhs_icon.png"
+}
